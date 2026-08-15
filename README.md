@@ -1,5 +1,7 @@
 # llm-image-bridge
 
+中文文档 | [English](README_EN.md)
+
 > AI Agent Skill:让 DeepSeek / GLM 等纯文本模型"看见"图片 —— 通过任意 OpenAI 兼容协议的视觉模型做"图片 → 文字描述"桥接,内置千问 Qwen3-VL、智谱 GLM-4.6V、GPT-5.5、Gemini 3 等预设,填入 API Key 即可使用。适用于 Claude Code、Codex 等任意支持 Skills 或能执行脚本的 AI Agent。
 
 ## 背景
