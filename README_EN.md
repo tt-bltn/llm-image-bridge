@@ -35,9 +35,22 @@ The agent will clone it and copy it into the skills directory. Then follow up wi
 
 > **Help me configure the vision provider API key**
 
-The agent will list the built-in providers (Qwen / Zhipu / OpenAI / Gemini, etc.). Pick one and give it your key.
+The agent will list the built-in providers (Qwen / Zhipu / OpenAI / Gemini, etc.). Pick one, then provide the key through a config file or environment variable as prompted.
 
 **Verify**: paste any screenshot and say "**look at this image**" — if your text-only model describes the image, the bridge is working.
+
+### End-to-End Installation and Usage Example
+
+The walkthrough below shows the complete flow:
+
+1. Send the repository URL to your agent and ask it to install the Skill
+2. Ask the agent to configure a vision provider and select `dashscope` (Qwen)
+3. Configure the API key, generate a test image, and verify the recognition pipeline
+4. Once verified, paste an image into a text-only model's chat or simply say "look at this image"
+
+![Complete example of installing, configuring, and verifying llm-image-bridge with an agent](assets/agent-installation-and-usage-example.jpeg)
+
+> The API key in the screenshot is hidden. In real usage, prefer `config.json` or an environment variable, and never expose a real key in chat history, terminal screenshots, or a Git repository.
 
 ### Option 2: Manual installation
 
@@ -156,6 +169,8 @@ The repo root is the human-facing front door; the `llm-image-bridge/` subdirecto
 llm-image-bridge/                 # ← GitHub repo root
 ├── README.md                     # 中文文档
 ├── README_EN.md                  # This file
+├── assets/
+│   └── agent-installation-and-usage-example.jpeg  # Installation and usage example
 ├── LICENSE                       # MIT
 ├── .gitignore                    # Excludes config.json (plaintext keys)
 └── llm-image-bridge/             # ← Skill unit; copy wholesale into ~/.claude/skills/

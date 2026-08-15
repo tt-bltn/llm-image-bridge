@@ -35,9 +35,22 @@ Agent 会自动完成 clone、复制到 skills 目录的全过程。装完后再
 
 > **帮我配置一下视觉服务商的 API Key**
 
-Agent 会列出内置服务商(千问/智谱/OpenAI/Gemini 等),你选一个并告诉它 Key 即可。
+Agent 会列出内置服务商(千问/智谱/OpenAI/Gemini 等)。选择一个后,按提示通过配置文件或环境变量提供 Key 即可。
 
 **验证是否装好**:随便发一张截图,说"**看这张图**"——纯文本模型能描述出图片内容,就说明桥接生效了。
+
+### 完整安装与使用样例
+
+下面的实操截图演示了完整流程:
+
+1. 把仓库地址发给 Agent,让它安装本 Skill
+2. 让 Agent 配置视觉服务商,并选择 `dashscope`(千问)
+3. 配置 API Key 后生成测试图,验证图片识别链路
+4. 验证通过后,在纯文本模型的对话中直接粘贴图片或说"看这张图"即可
+
+![Agent 安装、配置并验证 llm-image-bridge 的完整样例](assets/agent-installation-and-usage-example.jpeg)
+
+> 截图中的 API Key 已隐藏。实际使用时请优先通过 `config.json` 或环境变量配置 Key,不要把真实 Key 留在对话记录、终端截图或 Git 仓库中。
 
 ### 方式二:手动安装
 
@@ -155,6 +168,9 @@ python3 ~/.claude/skills/llm-image-bridge/scripts/recognize_image.py /path/to/im
 ```
 llm-image-bridge/                 # ← GitHub 仓库根
 ├── README.md                     # 项目说明(本文件)
+├── README_EN.md                  # English documentation
+├── assets/
+│   └── agent-installation-and-usage-example.jpeg  # 安装与使用样例
 ├── LICENSE                       # MIT
 ├── .gitignore                    # 排除 config.json(明文 Key)
 └── llm-image-bridge/             # ← Skill 本体,整个复制到 ~/.claude/skills/ 即可
