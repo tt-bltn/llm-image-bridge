@@ -1,0 +1,29 @@
+{
+  "active_provider": "dashscope",
+  "providers": {
+    "dashscope": {
+      "api_key": "sk-xxx"
+    },
+    "zhipu": {
+      "api_key": "xxx.yyy"
+    },
+    "siliconflow": {
+      "api_key": "sk-xxx"
+    },
+    "openai": {
+      "api_key": "sk-xxx",
+      "model": "gpt-4o-mini"
+    },
+    "gemini": {
+      "api_key": "xxx"
+    },
+    "openrouter": {
+      "api_key": "sk-or-xxx"
+    },
+    "custom": {
+      "api_key": "your-key",
+      "base_url": "https://your-endpoint/v1",
+      "model": "your-vision-model"
+    }
+  }
+}

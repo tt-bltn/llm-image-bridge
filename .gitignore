@@ -1,0 +1,7 @@
+# 明文存放的 API Key,绝不能提交
+config.json
+
+# 系统/编辑器杂项
+.DS_Store
+__pycache__/
+*.pyc
